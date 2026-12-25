@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T06:00:22.316Z",
+  "updatedAt": "2026-12-25T19:48:35+02:00",
   "events": [
     {
       "id": "marvel-winter-gift-2026",
       "game": "Marvel Rivals",
       "title": "Winter Gift — бесплатная эмоция Cool-Headed",
-      "description": "В Times Square взаимодействуй с рождественской ёлкой: можно открыть до трёх подарков, по одному в день. Первый подарок гарантирует универсальную эмоцию Cool-Headed; каждый подарок также даёт случайное количество Units.",
+      "description": "В Times Square взаимодействуй с рождественской ёлкой: открой до трёх подарков, по одному в день. Первый подарок гарантирует универсальную эмоцию Cool-Headed; каждый подарок также даёт случайное количество Units.",
       "category": "freebie",
       "deadline": "2026-12-31T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261223/41548_1323725.html",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     },
     {
       "id": "marvel-doomsday-nightcrawler-2026",
@@ -22,7 +22,7 @@
       "deadline": "2027-01-28T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/20261216/41525_1323098.html",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     },
     {
       "id": "marvel-thor-twitch-drops-2026",
@@ -33,7 +33,7 @@
       "deadline": "2027-01-08T09:00:00Z",
       "claimUrl": "https://www.twitch.tv/drops/campaigns",
       "sourceUrl": "https://www.marvelrivals.com/20261216/41525_1323098.html",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     },
     {
       "id": "marvel-merry-winter-night-2026",
@@ -44,7 +44,7 @@
       "deadline": "2027-01-28T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/20261209/41525_1322474.html",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     },
     {
       "id": "marvel-moon-knight-twitch-drops-2026",
@@ -55,40 +55,40 @@
       "deadline": "2027-01-08T09:00:00Z",
       "claimUrl": "https://www.twitch.tv/drops/campaigns",
       "sourceUrl": "https://www.marvelrivals.com/20261209/41525_1322474.html",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     },
     {
       "id": "apex-winter-express-2026",
       "game": "Apex Legends",
       "title": "Winter Express — праздничный временный режим",
-      "description": "Вернулся режим с тремя отрядами и захватом праздничного поезда на World’s Edge. Игра доступна ограниченное время; официальный анонс указывает даты 8 декабря — 5 января, точное время завершения не опубликовано.",
+      "description": "Вернулся режим с тремя отрядами и захватом праздничного поезда на World's Edge. Игра доступна ограниченное время; официальный анонс указывает даты 8 декабря 2026 — 5 января 2027, точное время завершения не опубликовано.",
       "category": "event",
       "deadline": null,
       "claimUrl": null,
-      "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "sourceUrl": "https://careers.ea.com/games/apex-legends/apex-legends/news/winter-express-event",
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     },
     {
       "id": "fortnite-winterfest-2026",
       "game": "Fortnite",
       "title": "Winterfest 2026 — 14 бесплатных подарков",
-      "description": "Заходи в домик Crackshot’s Cabin и открывай праздничные подарки. За 4 открытых подарка разблокируется Snaffle, за 8 — Tanker; среди остальных наград косметика и Snowbud. Официальный анонс указывает период 17 декабря — 8 января, точное время окончания не опубликовано.",
+      "description": "Заходи в домик Crackshot's Cabin и открывай праздничные подарки. За 4 открытых подарка разблокируется Snaffle, за 8 — Tanker; среди остальных наград косметика и Snowbud. Официальный анонс указывает период 17 декабря 2026 — 8 января 2027, точное время окончания не опубликовано.",
       "category": "freebie",
       "deadline": null,
       "claimUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
       "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     },
     {
       "id": "forza-holiday-cadillac-cts-v-2026",
       "game": "Forza Horizon 5",
       "title": "2014 Cadillac CTS-V Sport Wagon — Festival Playlist",
-      "description": "Набери 20 очков в четвёртой неделе Winter Festival Playlist (Horizon Holiday Mix-up), чтобы разблокировать автомобиль. Официальная страница указывает период 24–31 декабря, но не публикует точное время закрытия.",
+      "description": "Набери 20 очков в четвёртой неделе Winter Festival Playlist (Horizon Holiday Mix-up), чтобы разблокировать автомобиль. Официальная страница указывает период 24–31 декабря 2026; точное время закрытия не опубликовано, поэтому точный timestamp не задан.",
       "category": "freebie",
       "deadline": null,
       "claimUrl": null,
       "sourceUrl": "https://forza.net/news/forza-horizon-5-horizon-holiday-mixup-2026",
-      "updatedAt": "2026-12-25T06:00:22.316Z"
+      "updatedAt": "2026-12-25T19:48:35+02:00"
     }
   ]
 }
