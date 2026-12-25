@@ -23,7 +23,7 @@ function activeEvents(payload){
 async function loadFeed(){
   let networkError=null;
   try{
-    const req=new Request(DATA_URL);
+    const req=new Request(DATA_URL+"&nocache="+Date.now());
     req.method="GET";
     req.headers={"Accept":"application/vnd.github.raw+json","User-Agent":"GAME-RADAR-Scriptable"};
     req.timeoutInterval=20;
@@ -100,8 +100,7 @@ if(family==="accessoryCircular"){
  for(const e of events.slice(0,8)){row(w,e);w.addSpacer(9);}
  w.addSpacer();add(w,"UPDATED · "+(result.data.updatedAt||"нет данных"),8,C.muted);
 }
-const first=events.find(e=>e.claimUrl||e.sourceUrl);
-w.url=first?(first.claimUrl||first.sourceUrl):"https://github.com/eu6tace/GameRadar";
+w.url="scriptable:///run?scriptName=GAME%20RADAR";
 w.refreshAfterDate=new Date(Date.now()+30*60*1000);
 Script.setWidget(w);
 if(config.runsInApp){
