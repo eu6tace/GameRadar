@@ -83,21 +83,21 @@ function glassImage(family) {
 
   // Low-opacity body: lets the home-screen wallpaper show through.
   const body = new Path();
-  body.addRoundedRect(rect, radius);
+  body.addRoundedRect(rect, radius, radius);
   ctx.setFillColor(new Color("#F9EAF2", 0.105));
   ctx.addPath(body);
   ctx.fillPath();
 
   // Very subtle wine tint near the lower edge, not a solid gradient panel.
   const lower = new Path();
-  lower.addRoundedRect(new Rect(5, H * 0.48, W - 10, H * 0.48), radius * 0.72);
+  lower.addRoundedRect(new Rect(5, H * 0.48, W - 10, H * 0.48), radius * 0.72, radius * 0.72);
   ctx.setFillColor(new Color("#57223F", 0.075));
   ctx.addPath(lower);
   ctx.fillPath();
 
   // Top glass sheen.
   const sheen = new Path();
-  sheen.addRoundedRect(new Rect(7, 6, W - 14, Math.max(48, H * 0.23)), radius * 0.72);
+  sheen.addRoundedRect(new Rect(7, 6, W - 14, Math.max(48, H * 0.23)), radius * 0.72, radius * 0.72);
   ctx.setFillColor(new Color("#FFFFFF", 0.075));
   ctx.addPath(sheen);
   ctx.fillPath();
@@ -109,7 +109,7 @@ function glassImage(family) {
   ctx.strokePath();
 
   const inner = new Path();
-  inner.addRoundedRect(new Rect(8, 8, W - 16, H - 16), Math.max(12, radius - 5));
+  inner.addRoundedRect(new Rect(8, 8, W - 16, H - 16), Math.max(12, radius - 5), Math.max(12, radius - 5));
   ctx.setLineWidth(1.5);
   ctx.setStrokeColor(new Color("#FFDCEC", 0.22));
   ctx.addPath(inner);
@@ -190,7 +190,6 @@ function countBlock(parent, count, small = false) {
   const line = parent.addStack();
   line.centerAlignContent();
   const n = add(line, count, small ? 33 : 39, C.white, true);
-  n.textOpacity = 1;
   line.addSpacer(9);
   const labels = line.addStack();
   labels.layoutVertically();
