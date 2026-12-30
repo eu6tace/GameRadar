@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:05:41+02:00",
+  "updatedAt": "2026-12-30T19:46:14+02:00",
   "events": [
     {
       "id": "marvel-winter-gift-2026",
@@ -11,7 +11,7 @@
       "deadline": "2026-12-31T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261223/41548_1323725.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "marvel-storm-sacred-skies-upgrade-2026",
@@ -22,7 +22,7 @@
       "deadline": "2027-01-15T02:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261223/41548_1323725.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "marvel-doomsday-nightcrawler-2026",
@@ -33,18 +33,18 @@
       "deadline": "2027-01-28T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "marvel-thor-twitch-drops-2026",
       "game": "Marvel Rivals",
       "title": "Twitch Drops — Thor: Avengers: Doomsday",
-      "description": "Смотри трансляции Marvel Rivals с активированными Drops, предварительно связав Twitch и игровой аккаунт. В кампании доступны костюм Thor, MVP и дополнительные предметы; прогресс и полученные награды проверяй в Twitch Drops Inventory. Кампания завершается 8 января 2027, 09:00 UTC.",
+      "description": "Смотри трансляции Marvel Rivals с активными Drops, предварительно связав Twitch и игровой аккаунт. В кампании доступны костюм Thor, MVP и дополнительные предметы; прогресс и полученные награды проверяй в Twitch Drops Inventory. Кампания завершается 8 января 2027, 09:00 UTC.",
       "category": "twitch_drop",
       "deadline": "2027-01-08T09:00:00Z",
       "claimUrl": "https://www.twitch.tv/drops/campaigns",
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "marvel-merry-winter-night-2026",
@@ -55,7 +55,7 @@
       "deadline": "2027-01-28T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/20261209/41525_1322474.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "marvel-moon-knight-twitch-drops-2026",
@@ -66,7 +66,7 @@
       "deadline": "2027-01-08T09:00:00Z",
       "claimUrl": "https://www.twitch.tv/drops/campaigns",
       "sourceUrl": "https://www.marvelrivals.com/20261209/41525_1322474.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "marvel-jeffs-winter-splash-2026",
@@ -77,7 +77,7 @@
       "deadline": "2027-01-14T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "marvel-path-to-doomsday-2026",
@@ -88,7 +88,7 @@
       "deadline": "2027-01-14T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "apex-winter-express-2026",
@@ -99,7 +99,7 @@
       "deadline": null,
       "claimUrl": null,
       "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "fortnite-winterfest-2026",
@@ -110,7 +110,7 @@
       "deadline": null,
       "claimUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
       "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     },
     {
       "id": "forza-holiday-cadillac-cts-v-2026",
@@ -121,7 +121,7 @@
       "deadline": null,
       "claimUrl": null,
       "sourceUrl": "https://forza.net/news/forza-horizon-5-horizon-holiday-mixup-2026",
-      "updatedAt": "2026-12-29T19:05:41+02:00"
+      "updatedAt": "2026-12-30T19:46:14+02:00"
     }
   ]
 }
