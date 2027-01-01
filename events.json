@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:45:32+02:00",
+  "updatedAt": "2027-01-01T19:16:37+02:00",
   "events": [
     {
       "id": "marvel-storm-sacred-skies-upgrade-2026",
@@ -83,20 +83,9 @@
       "id": "marvel-new-year-2027-title",
       "game": "Marvel Rivals",
       "title": "Бесплатный титул New Year 2027",
-      "description": "Зайди в игровой хаб Times Square в период с 1 января 2027, 00:00 EST по 3 января 2027, 00:00 EST. Титул New Year 2027 будет отправлен внутриигровой почтой. Время окна: 2027-01-01T05:00:00Z — 2027-01-03T05:00:00Z.",
+      "description": "Зайди в игровой хаб Times Square с 1 января 2027, 00:00 EST по 3 января 2027, 00:00 EST. Титул New Year 2027 отправляется внутриигровой почтой. Дедлайн — 2027-01-03T05:00:00Z (07:00 по Вильнюсу).",
       "category": "freebie",
       "deadline": "2027-01-03T05:00:00Z",
-      "claimUrl": null,
-      "sourceUrl": "https://www.marvelrivals.com/20261230/41525_1324545.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
-    },
-    {
-      "id": "marvel-times-square-ball-drop-2027",
-      "game": "Marvel Rivals",
-      "title": "Times Square New Year's Ball Drop",
-      "description": "Внутриигровое празднование Нового года с обратным отсчётом и фейерверками в Times Square. Период: 31 декабря 2026, 20:00 — 1 января 2027, 01:00 по времени Нью-Йорка (EST), то есть 2027-01-01T01:00Z — 2027-01-01T06:00Z.",
-      "category": "event",
-      "deadline": "2027-01-01T06:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/20261230/41525_1324545.html",
       "updatedAt": "2026-12-31T19:45:32+02:00"
@@ -127,23 +116,23 @@
       "id": "fortnite-winterfest-2026",
       "game": "Fortnite",
       "title": "Winterfest 2026 — 14 бесплатных подарков",
-      "description": "Заходи в Crackshot's Cabin и открывай праздничные подарки. За четыре открытых подарка разблокируется Snaffle, за восемь — Tanker; среди наград также Snowbud и косметические предметы. Период указан как 17 декабря 2026 — 8 января 2027, точное время окончания в официальном анонсе не указано.",
+      "description": "Заходи в Crackshot's Cabin и открывай праздничные подарки. За 4 подарка разблокируется Snaffle, за 8 — Tanker; среди наград также Snowbud и косметические предметы. По справке Epic событие заканчивается 8 января 2027 в 09:00 ET (14:00 UTC).",
       "category": "freebie",
-      "deadline": null,
+      "deadline": "2027-01-08T14:00:00Z",
       "claimUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
       "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
       "updatedAt": "2026-12-31T19:45:32+02:00"
     },
     {
-      "id": "forza-holiday-cadillac-cts-v-2026",
+      "id": "forza-horizon-extreme-deberti-c10-slayer-2027",
       "game": "Forza Horizon 5",
-      "title": "2014 Cadillac CTS-V Sport Wagon — Festival Playlist",
-      "description": "Набери 20 очков в четвёртой неделе Winter Festival Playlist (Horizon Holiday Mix-up), чтобы разблокировать автомобиль. Неделя проходит с 24 по 31 декабря 2026; точное время окончания официально не опубликовано.",
+      "title": "1965 DeBerti Chevrolet C10 ‘Slayer’ — Horizon Extreme",
+      "description": "Набери 20 очков в первой неделе Summer сезона Horizon Extreme Festival Playlist. Награда доступна с 31 декабря 2026 по 7 января 2027; точное время завершения официальная публикация не указывает.",
       "category": "freebie",
       "deadline": null,
       "claimUrl": null,
-      "sourceUrl": "https://forza.net/news/forza-horizon-5-horizon-holiday-mixup-2026",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "sourceUrl": "https://forza.net/news/forza-horizon-5-horizon-extreme-2026",
+      "updatedAt": "2027-01-01T19:16:37+02:00"
     }
   ]
 }
