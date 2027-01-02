@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T19:16:37+02:00",
+  "updatedAt": "2027-01-02T19:08:00+02:00",
   "events": [
     {
       "id": "marvel-storm-sacred-skies-upgrade-2026",
@@ -11,7 +11,7 @@
       "deadline": "2027-01-15T02:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261223/41548_1323725.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-doomsday-nightcrawler-2026",
@@ -22,7 +22,7 @@
       "deadline": "2027-01-28T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-thor-twitch-drops-2026",
@@ -33,7 +33,7 @@
       "deadline": "2027-01-08T09:00:00Z",
       "claimUrl": "https://www.twitch.tv/drops/campaigns",
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-merry-winter-night-2026",
@@ -44,7 +44,7 @@
       "deadline": "2027-01-28T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/20261209/41525_1322474.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-moon-knight-twitch-drops-2026",
@@ -54,8 +54,8 @@
       "category": "twitch_drop",
       "deadline": "2027-01-08T09:00:00Z",
       "claimUrl": "https://www.twitch.tv/drops/campaigns",
-      "sourceUrl": "https://www.marvelrivals.com/20261209/41525_1322474.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261209/41525_1322474.html",
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-jeffs-winter-splash-2026",
@@ -66,7 +66,7 @@
       "deadline": "2027-01-14T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-path-to-doomsday-2026",
@@ -77,7 +77,7 @@
       "deadline": "2027-01-14T09:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261216/41548_1323098.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-new-year-2027-title",
@@ -88,7 +88,7 @@
       "deadline": "2027-01-03T05:00:00Z",
       "claimUrl": null,
       "sourceUrl": "https://www.marvelrivals.com/20261230/41525_1324545.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "marvel-festive-throwback-extended-2026",
@@ -98,8 +98,8 @@
       "category": "event",
       "deadline": "2027-01-15T02:00:00Z",
       "claimUrl": null,
-      "sourceUrl": "https://www.marvelrivals.com/20261230/41525_1324545.html",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261230/41525_1324545.html",
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "apex-winter-express-2026",
@@ -110,7 +110,7 @@
       "deadline": null,
       "claimUrl": null,
       "sourceUrl": "https://www.ea.com/games/apex-legends/apex-legends/news/winter-express-event",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "fortnite-winterfest-2026",
@@ -121,7 +121,18 @@
       "deadline": "2027-01-08T14:00:00Z",
       "claimUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
       "sourceUrl": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
-      "updatedAt": "2026-12-31T19:45:32+02:00"
+      "updatedAt": "2027-01-02T19:08:00+02:00"
+    },
+    {
+      "id": "fortnite-infinite-hours-2027-01-02",
+      "game": "Fortnite",
+      "title": "Infinite Hours — повышенная частота Frozen Sprites",
+      "description": "Специальные игровые окна 2 января: 14:00 ET (19:00 UTC) и 21:00 ET (3 января, 02:00 UTC). В матчах появляются три Shockwave Grenades, а Frozen Sprites чаще встречаются в сундуках. Это ограниченный игровой бонус, не отдельная косметическая награда.",
+      "category": "event",
+      "deadline": "2027-01-03T02:00:00Z",
+      "claimUrl": null,
+      "sourceUrl": "https://www.fortnite.com/@epic/battle-royale",
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     },
     {
       "id": "forza-horizon-extreme-deberti-c10-slayer-2027",
@@ -131,8 +142,8 @@
       "category": "freebie",
       "deadline": null,
       "claimUrl": null,
-      "sourceUrl": "https://forza.net/news/forza-horizon-5-horizon-extreme-2026",
-      "updatedAt": "2027-01-01T19:16:37+02:00"
+      "sourceUrl": "https://forza.net/en-AU/news/forza-horizon-5-horizon-extreme-2026",
+      "updatedAt": "2027-01-02T19:08:00+02:00"
     }
   ]
 }
